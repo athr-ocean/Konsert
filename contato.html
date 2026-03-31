@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contato | Curiosidades & Manutenção de PCs</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script
+      src="https://kit.fontawesome.com/a2d9d5df00.js"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script defer src="js/script.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>
+          <a href="index.html" class="logo">
+            <img src="img/LogoK.png" alt="Konsert Logo" />
+          </a>
+        </h1>
+        <nav aria-label="Menu principal">
+          <a href="index.html">Início</a>
+          <a href="curiosidades.html">Curiosidades</a>
+          <a href="manutencao.html">Manutenção</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="contato.html" class="ativo" aria-current="page">Contato</a>
+        </nav>
+        <div class="tools">
+          <input
+            type="search"
+            id="searchInput"
+            class="search-bar"
+            placeholder="Buscar..."
+            aria-label="Buscar contatos"
+            autocomplete="off"
+          />
+          <button
+            id="toggleTheme"
+            class="toggle-theme"
+            aria-label="Alternar tema"
+            title="Alternar tema"
+          >
+            ☀️
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="bem-vindo" data-aos="fade-up">
+        <h2>Entre em Contato</h2>
+        <p style="text-align: center">
+          Fale conosco pelas redes sociais abaixo.
+        </p>
+
+        <div class="redes-sociais" role="list" aria-label="Redes sociais">
+          <a
+            href="https://www.flaticon.com/free-icon/whatsapp_1384023?term=whatsapp&page=1&position=4&origin=tag&related_id=1384023"
+            target="_blank"
+            rel="noopener"
+            class="btn-whatsapp"
+            role="listitem"
+            aria-label="WhatsApp"
+          >
+            <i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp
+          </a>
+          <a
+            href="https://www.instagram.com/SEUINSTAGRAM"
+            target="_blank"
+            rel="noopener"
+            class="btn-instagram"
+            role="listitem"
+            aria-label="Instagram"
+          >
+            <i class="fab fa-instagram" aria-hidden="true"></i> Instagram
+          </a>
+          <a
+            href="https://www.facebook.com/SEUFACEBOOK"
+            target="_blank"
+            rel="noopener"
+            class="btn-facebook"
+            role="listitem"
+            aria-label="Facebook"
+          >
+            <i class="fab fa-facebook" aria-hidden="true"></i> Facebook
+          </a>
+          <a
+            href="mailto:SEUEMAIL@exemplo.com"
+            class="btn-email"
+            role="listitem"
+            aria-label="Enviar e-mail"
+          >
+            <i class="fas fa-envelope" aria-hidden="true"></i> E-mail
+          </a>
+        </div>
+      </section>
+
+      <section data-aos="fade-up" aria-labelledby="locationTitle">
+        <h2 id="locationTitle">Localização</h2>
+        <p>
+          Atendimento online. Disponível para ajudar você de qualquer lugar!
+        </p>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3941.917772316384!2d-35.503950785430985!3d-7.876725593187075!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7b271b1774ff5e25%3A0x5956e6ff7964b0de!2sFloresta%2C%20Pernambuco%2C%20Brasil!5e0!3m2!1spt-BR!2sus!4v1682698369885!5m2!1spt-BR!2sus"
+          width="100%"
+          height="320"
+          style="border: 0; border-radius: 12px; margin-top: 1rem"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Mapa localização Floresta, Pernambuco, Brasil"
+        ></iframe>
+      </section>
+    </main>
+
+    <button
+      id="backToTop"
+      title="Voltar ao topo"
+      aria-label="Botão para voltar ao topo da página"
+    >
+      ↑
+    </button>
+
+    <footer class="rodape-simples" role="contentinfo">
+      <div class="container rodape-conteudo">
+        <p>&copy; 2025 - Konsert Community</p>
+        <nav class="rodape-links" aria-label="Links do rodapé">
+          <a href="index.html">Início</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="curiosidades.html">Curiosidades</a>
+          <a href="manutencao.html">Manutenção</a>
+          <a href="contato.html" aria-current="page">Contato</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

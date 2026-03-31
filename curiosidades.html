@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Curiosidades | Curiosidades & Manutenção de PCs</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <script
+      src="https://kit.fontawesome.com/a2d9d5df00.js"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script defer src="js/script.js"></script>
+    <script defer src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        AOS.init({
+          once: true,
+          duration: 700,
+          easing: "ease-in-out",
+        });
+      });
+    </script>
+    <style>
+      .video iframe {
+        width: 100% !important;
+        height: auto !important;
+        aspect-ratio: 16 / 9;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <h1>
+          <a href="index.html" class="logo">
+            <img src="img/LogoK.png" alt="Konsert Logo" />
+          </a>
+        </h1>
+        <nav aria-label="Menu principal">
+          <a href="index.html">Início</a>
+          <a href="curiosidades.html" class="ativo" aria-current="page"
+            >Curiosidades</a
+          >
+          <a href="manutencao.html">Manutenção</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="contato.html">Contato</a>
+        </nav>
+        <div class="tools">
+          <input
+            type="search"
+            id="searchInput"
+            class="search-bar"
+            placeholder="Buscar..."
+            aria-label="Buscar curiosidades"
+            autocomplete="off"
+          />
+          <button
+            id="toggleTheme"
+            class="toggle-theme"
+            aria-label="Alternar tema"
+            title="Alternar tema"
+          >
+            ☀️
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="bem-vindo" data-aos="fade-up">
+        <h2>Curiosidades Tecnológicas</h2>
+        <p>
+          Explore vídeos interessantes e fatos curiosos que mostram a evolução
+          da tecnologia e seus impactos.
+        </p>
+        <div class="videos" role="list">
+          <article
+            class="video"
+            tabindex="0"
+            role="listitem"
+            aria-label="Como funciona a internet"
+          >
+            <iframe
+              src="https://www.youtube.com/embed/AABqPceCwZk"
+              loading="lazy"
+              title="Como Funciona a Internet?"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <h3>Como funciona a internet</h3>
+            <p>
+              Descubra de forma simples como a internet conecta o mundo inteiro.
+            </p>
+          </article>
+
+          <article
+            class="video"
+            tabindex="0"
+            role="listitem"
+            aria-label="O que são nuvens de dados?"
+          >
+            <iframe
+              src="https://www.youtube.com/embed/ymZo-ZwXFw8"
+              loading="lazy"
+              title="O que é cloud computing e como funciona? (Computação em Nuvem)"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <h3>O que são nuvens de dados?</h3>
+            <p>
+              Entenda o conceito de armazenamento na nuvem e como ela funciona.
+            </p>
+          </article>
+
+          <article
+            class="video"
+            tabindex="0"
+            role="listitem"
+            aria-label="A história dos processadores"
+          >
+            <iframe
+              src="https://www.youtube.com/embed/GRuTNQlLxrU"
+              loading="lazy"
+              title="O que é um processador e qual a sua função? (Informática Básica)"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <h3>A história dos processadores</h3>
+            <p>
+              Veja a evolução dos processadores desde os primeiros até os
+              atuais.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section data-aos="fade-up" aria-labelledby="more-content">
+        <h2 id="more-content">Mais Conteúdos Interessantes</h2>
+        <p>
+          Assista outros vídeos que aprofundam em temas atuais da tecnologia.
+        </p>
+        <div class="videos" role="list">
+          <article
+            class="video"
+            tabindex="0"
+            role="listitem"
+            aria-label="Inteligência Artificial: o que é e como funciona"
+          >
+            <iframe
+              src="https://www.youtube.com/embed/CmAcro8YblU"
+              loading="lazy"
+              title="ORIGEM e CONCEITO de IA: O que é uma Inteligência Artificial ?"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <h3>Inteligência Artificial: o que é e como funciona</h3>
+            <p>Descubra como a IA está transformando o mundo ao nosso redor.</p>
+          </article>
+
+          <article
+            class="video"
+            tabindex="0"
+            role="listitem"
+            aria-label="Linha do tempo dos sistemas operacionais Windows"
+          >
+            <iframe
+              src="https://www.youtube.com/embed/TZ9SpqHkIcc"
+              loading="lazy"
+              title="A História do Windows (TODAS as Evoluções do Windows / Microsoft / Bill Gates)"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <h3>A história do Windows</h3>
+            <p>Uma linha do tempo dos sistemas operacionais da Microsoft.</p>
+          </article>
+
+          <article
+            class="video"
+            tabindex="0"
+            role="listitem"
+            aria-label="SSD vs HD, diferença das tecnologias de armazenamento"
+          >
+            <iframe
+              src="https://www.youtube.com/embed/4f4saFpRlvU"
+              loading="lazy"
+              title="SSD vs. HDD,  Windows 10"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <h3>SSD vs HD</h3>
+            <p>Entenda a diferença entre as tecnologias de armazenamento.</p>
+          </article>
+        </div>
+      </section>
+
+
+    <button
+      id="backToTop"
+      title="Voltar ao topo"
+      aria-label="Botão para voltar ao topo da página"
+    >
+      ↑
+    </button>
+
+    <footer class="rodape-simples" role="contentinfo">
+      <div class="container rodape-conteudo">
+        <p>&copy; 2025 - Konsert Community</p>
+        <nav class="rodape-links" aria-label="Links do rodapé">
+          <a href="index.html">Início</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="contato.html">Contato</a>
+          <a href="curiosidades.html" aria-current="page">Curiosidades</a>
+          <a href="manutencao.html">Manutenção</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

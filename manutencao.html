@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Manutenção | Curiosidades & Manutenção de PCs</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <script
+      src="https://kit.fontawesome.com/a2d9d5df00.js"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script defer src="js/script.js"></script>
+    <script defer src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        AOS.init({
+          once: true,
+          duration: 700,
+          easing: "ease-in-out",
+        });
+      });
+    </script>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>
+          <a href="index.html" class="logo">
+            <img src="img/LogoK.png" alt="Konsert Logo" />
+          </a>
+        </h1>
+        <nav aria-label="Menu principal">
+          <a href="index.html">Início</a>
+          <a href="curiosidades.html">Curiosidades</a>
+          <a href="manutencao.html" class="ativo" aria-current="page"
+            >Manutenção</a
+          >
+          <a href="sobre.html">Sobre</a>
+          <a href="contato.html">Contato</a>
+        </nav>
+        <div class="tools">
+          <input
+            type="search"
+            id="searchInput"
+            class="search-bar"
+            placeholder="Buscar..."
+            aria-label="Buscar tópicos de manutenção"
+            autocomplete="off"
+          />
+          <button
+            id="toggleTheme"
+            class="toggle-theme"
+            aria-label="Alternar tema"
+            title="Alternar tema"
+          >
+            ☀️
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="bem-vindo" data-aos="fade-up">
+        <h2>Manutenção de PCs</h2>
+        <p>
+          Aprenda com vídeos completos e atualizados os detalhes da manutenção
+          para seu computador durar mais, funcionar melhor e mais seguro.
+        </p>
+        <div class="botoes-topicos" role="list">
+          <a
+            href="#hardware"
+            role="listitem"
+            aria-label="Ir para tópico Hardware"
+            >Hardware</a
+          >
+          <a
+            href="#software"
+            role="listitem"
+            aria-label="Ir para tópico Software"
+            >Software</a
+          >
+          <a href="#limpeza" role="listitem" aria-label="Ir para tópico Limpeza"
+            >Limpeza</a
+          >
+          <a
+            href="#desempenho"
+            role="listitem"
+            aria-label="Ir para tópico Otimização"
+            >Otimização</a
+          >
+          <a
+            href="#seguranca"
+            role="listitem"
+            aria-label="Ir para tópico Segurança"
+            >Segurança</a
+          >
+        </div>
+      </section>
+
+      <section id="hardware" data-aos="fade-up" aria-labelledby="hardwareTitle">
+        <h2 id="hardwareTitle">Hardware</h2>
+        <p>
+          Cuidados e dicas para montar e manter seus componentes físicos em
+          perfeito estado, evitando falhas e melhorando desempenho.
+        </p>
+        <div class="videos" role="list">
+          <article
+            class="video"
+            tabindex="0"
+            role="listitem"
+            aria-label="Vídeo Montagem de PC completo passo a passo"
+          >
+            <iframe
+              src="https://www.youtube.com/embed/PlcyMpY0NK0?si=G-1_CV6q8rRdQW4i"
+              loading="lazy"
+              title="Montagem de PC"
+              allowfullscreen
+            ></iframe>
+            <h3>Montagem de PC</h3>
+            <p>
+              Aprenda como montar um PC passo a passo, desde o gabinete até a
+              placa de vídeo.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="software" data-aos="fade-up" aria-labelledby="softwareTitle">
+        <h2 id="softwareTitle">Software</h2>
+        <p>
+          Tutoriais essenciais para manter seu sistema operacional e programas
+          funcionando perfeitamente.
+        </p>
+        <div class="videos" role="list">
+          <article
+            class="video"
+            tabindex="0"
+            role="listitem"
+            aria-label="Vídeo Formatando Windows"
+          >
+            <iframe
+              src="https://www.youtube.com/embed/gaos8yXNwyk?si=CMUo_GXzEwofuBv0"
+              loading="lazy"
+              title="Formatando Windows"
+              allowfullscreen
+            ></iframe>
+            <h3>Formatando Windows</h3>
+            <p>
+              Veja como formatar e reinstalar o Windows de forma correta e
+              segura.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="limpeza" data-aos="fade-up" aria-labelledby="limpezaTitle">
+        <h2 id="limpezaTitle">Limpeza</h2>
+        <p>
+          Guia prático para limpar corretamente as partes internas do seu
+          computador.
+        </p>
+        <div class="videos" role="list">
+          <article
+            class="video"
+            tabindex="0"
+            role="listitem"
+            aria-label="Vídeo Guia prático para limpeza interna do PC"
+          >
+            <iframe
+              src="https://www.youtube.com/embed/6Z-iFYyzpsg?si=9Pt9b_tLl09zA-ln"
+              loading="lazy"
+              title="Limpeza interna"
+              allowfullscreen
+            ></iframe>
+            <h3>Limpeza interna</h3>
+            <p>
+              Guia prático para limpar corretamente as partes internas do seu
+              computador.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="desempenho"
+        data-aos="fade-up"
+        aria-labelledby="desempenhoTitle"
+      >
+        <h2 id="desempenhoTitle">Otimização de Desempenho</h2>
+        <p>
+          Melhore a velocidade e eficiência do seu PC com essas dicas de
+          otimização.
+        </p>
+        <div class="videos" role="list">
+          <article
+            class="video"
+            tabindex="0"
+            role="listitem"
+            aria-label="Vídeo Melhorando o desempenho"
+          >
+            <iframe
+              src="https://www.youtube.com/embed/RDIZXpe0yBQ?si=BQSkSVVv07dFo6Cq"
+              loading="lazy"
+              title="Melhorando o desempenho"
+              allowfullscreen
+            ></iframe>
+            <h3>Melhorando o desempenho</h3>
+            <p>
+              Dicas para acelerar seu PC e otimizar o desempenho do sistema
+              operacional.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="seguranca"
+        data-aos="fade-up"
+        aria-labelledby="segurancaTitle"
+      >
+        <h2 id="segurancaTitle">Segurança</h2>
+        <p>Como proteger seu computador contra ameaças digitais.</p>
+        <div class="videos" role="list">
+          <article
+            class="video"
+            tabindex="0"
+            role="listitem"
+            aria-label="Vídeo Protegendo seu PC contra vírus e malwares"
+          >
+            <iframe
+              src="https://www.youtube.com/embed/mU0Nmzn2MLs?si=FkhzNPwskZaF05WA"
+              loading="lazy"
+              title="Protegendo seu PC"
+              allowfullscreen
+            ></iframe>
+            <h3>Protegendo seu PC</h3>
+            <p>
+              Como proteger seu computador contra vírus, malwares e ameaças
+              digitais.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <button
+      id="backToTop"
+      title="Voltar ao topo"
+      aria-label="Botão para voltar ao topo da página"
+    >
+      ↑
+    </button>
+
+    <footer class="rodape-simples" role="contentinfo">
+      <div class="container rodape-conteudo">
+        <p>&copy; 2025 - Konsert Community</p>
+        <nav class="rodape-links" aria-label="Links do rodapé">
+          <a href="index.html">Início</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="contato.html">Contato</a>
+          <a href="curiosidades.html">Curiosidades</a>
+          <a href="manutencao.html" aria-current="page">Manutenção</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

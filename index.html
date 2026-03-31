@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <link rel="icon" type="image/png" href="img/letra-k.png" />
+    <!-- Define a codificação de caracteres como UTF-8 -->
+    <meta charset="UTF-8" />
+    <!-- Configura o viewport para responsividade em dispositivos móveis -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Título da página que aparece na aba do navegador -->
+    <title>Início | Konsert</title>
+
+    <!-- Importa a fonte 'Inter' do Google Fonts com pesos variados -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Link para o arquivo CSS principal do site -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Importa o CSS da biblioteca AOS (Animate On Scroll) para animações -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+    <!-- Importa o kit do Font Awesome para usar ícones, carregado de forma assíncrona -->
+    <script
+      src="https://kit.fontawesome.com/a2d9d5df00.js"
+      crossorigin="anonymous"
+      defer
+    ></script>
+
+    <!-- Script JavaScript local para funcionalidades personalizadas do site -->
+    <script defer src="js/script.js"></script>
+    <!-- Script da biblioteca AOS para animações de scroll -->
+    <script defer src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Inicializa o AOS após o carregamento do DOM -->
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        AOS.init({
+          once: true, // anima apenas uma vez
+          duration: 700, // duração da animação em ms
+          easing: "ease-in-out", // tipo de transição da animação
+        });
+      });
+    </script>
+  </head>
+
+  <body>
+    <!-- Cabeçalho do site -->
+    <header>
+      <div class="container">
+        <!-- Título principal com link para a página inicial -->
+        <h1>
+          <a href="index.html" class="logo">
+            <img src="img/LogoK.png" alt="Konsert Logo" />
+          </a>
+        </h1>
+
+        <!-- Navegação principal com links para as páginas do site -->
+        <nav aria-label="Menu principal">
+          <a href="index.html" class="ativo" aria-current="page">Início</a>
+          <a href="curiosidades.html">Curiosidades</a>
+          <a href="manutencao.html">Manutenção</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="contato.html">Contato</a>
+        </nav>
+
+        <!-- Área de ferramentas, contendo a barra de busca e o botão para trocar tema -->
+        <div class="tools">
+          <!-- Campo de busca acessível com placeholder e autocomplete desativado -->
+          <input
+            type="search"
+            id="searchInput"
+            class="search-bar"
+            placeholder="Buscar no site..."
+            aria-label="Buscar conteúdo"
+            autocomplete="off"
+          />
+          <!-- Botão para alternar entre tema claro e escuro -->
+          <button
+            id="toggleTheme"
+            class="toggle-theme"
+            aria-label="Alternar tema escuro/claro"
+            title="Alternar tema"
+          >
+            ☀️
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Conteúdo principal da página -->
+    <main>
+      <!-- Seção de boas-vindas com animação fade-down -->
+      <section class="bem-vindo" data-aos="fade-down">
+        <h1><strong>Bem-vindo ao Konsert</strong></h1>
+        <p class="subtitle">
+          Seu portal completo de conteúdos sobre <strong>tecnologia</strong>,
+          <br />
+          <strong>curiosidades</strong> e <strong>manutenção de PCs</strong>.
+        </p>
+      </section>
+
+      <!-- Seção de tópicos de manutenção com animação fade-up e label para acessibilidade -->
+      <section data-aos="fade-up" aria-labelledby="maintenanceTopics">
+        <h2 id="maintenanceTopics">Tópicos de Manutenção</h2>
+        <!-- Lista de botões que funcionam como links para seções específicas da página manutenção -->
+        <div class="botoes-topicos" role="list">
+          <a
+            href="manutencao.html#hardware"
+            role="listitem"
+            aria-label="Ir para tópico Hardware"
+            ><i class="fas fa-microchip" aria-hidden="true"></i> Hardware</a
+          >
+          <a
+            href="manutencao.html#software"
+            role="listitem"
+            aria-label="Ir para tópico Software"
+            ><i class="fas fa-laptop-code" aria-hidden="true"></i> Software</a
+          >
+          <a
+            href="manutencao.html#limpeza"
+            role="listitem"
+            aria-label="Ir para tópico Limpeza"
+            ><i class="fas fa-broom" aria-hidden="true"></i> Limpeza</a
+          >
+          <a
+            href="manutencao.html#desempenho"
+            role="listitem"
+            aria-label="Ir para tópico Otimização"
+            ><i class="fas fa-tachometer-alt" aria-hidden="true"></i>
+            Otimização</a
+          >
+          <a
+            href="manutencao.html#seguranca"
+            role="listitem"
+            aria-label="Ir para tópico Segurança"
+            ><i class="fas fa-shield-alt" aria-hidden="true"></i> Segurança</a
+          >
+        </div>
+      </section>
+
+      <!-- Seção com dicas rápidas para manutenção de computadores -->
+      <section
+        class="dicas-rapidas"
+        data-aos="fade-up"
+        aria-label="Dicas rápidas de manutenção de computadores"
+      >
+        <h2>
+          <i class="fas fa-lightbulb" aria-hidden="true"></i> Dicas Rápidas para
+          o seu PC
+        </h2>
+        <p class="subtitle-dicas">
+          Mantenha seu computador em dia com estas dicas essenciais!
+        </p>
+        <!-- Grid contendo artigos individuais de dicas -->
+        <div class="dicas-grid">
+          <article class="dica-item">
+            <i class="fas fa-fan icon-dica"></i>
+            <h3>🌬️ Evite o Superaquecimento</h3>
+            <p>Use suporte com ventilação e limpe os coolers regularmente.</p>
+          </article>
+          <article class="dica-item">
+            <i class="fas fa-lock icon-dica"></i>
+            <h3>🔒 Reforce sua Segurança</h3>
+            <p>Use senhas fortes e ative a verificação em duas etapas.</p>
+          </article>
+          <article class="dica-item">
+            <i class="fas fa-envelope-open-text icon-dica"></i>
+            <h3>📧 Cuidado com E-mails Suspeitos</h3>
+            <p>Não clique em anexos ou links desconhecidos por e-mail.</p>
+          </article>
+          <article class="dica-item">
+            <i class="fas fa-sync-alt icon-dica"></i>
+            <h3>🔄 Mantenha Tudo Atualizado</h3>
+            <p>Atualize drivers e o sistema operacional sempre que possível.</p>
+          </article>
+          <article class="dica-item">
+            <i class="fas fa-trash-alt icon-dica"></i>
+            <h3>🗑️ Desinstale Programas Inúteis</h3>
+            <p>Remova softwares que não utiliza para otimizar o desempenho.</p>
+          </article>
+          <article class="dica-item">
+            <i class="fas fa-cloud-upload-alt icon-dica"></i>
+            <h3>☁️ Faça Backups Regulares</h3>
+            <p>
+              Salve seus dados importantes em nuvem ou dispositivos externos.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Seção com vídeos recentes relacionados a manutenção e tecnologia -->
+      <section
+        data-aos="fade-up"
+        aria-label="Vídeos recentes sobre manutenção e tecnologia"
+        class="videos-section"
+      >
+        <h2>Vídeos Recentes</h2>
+        <!-- Carrossel de vídeos com artigos acessíveis e focáveis -->
+        <div class="videos carrossel">
+          <article
+            class="video"
+            tabindex="0"
+            aria-label="Vídeo Como limpar seu PC corretamente"
+          >
+            <!-- Video embed do YouTube com carregamento lazy para otimizar performance -->
+            <iframe
+              src="https://www.youtube.com/embed/Vw4Hhhq3hMw"
+              loading="lazy"
+              allowfullscreen
+              title="Como limpar seu PC corretamente"
+            ></iframe>
+            <h3>Como limpar seu PC corretamente</h3>
+            <p>
+              Dicas práticas para limpar o interior do seu computador de forma
+              segura.
+            </p>
+          </article>
+
+          <article
+            class="video"
+            tabindex="0"
+            aria-label="Vídeo Por que SSD é melhor que HD?"
+          >
+            <iframe
+              src="https://www.youtube.com/embed/g7sk4LiHu5Q"
+              loading="lazy"
+              allowfullscreen
+              title="Por que SSD é melhor que HD?"
+            ></iframe>
+            <h3>Por que SSD é melhor que HD?</h3>
+            <p>Veja como o SSD melhora o desempenho do seu computador.</p>
+          </article>
+
+          <article
+            class="video"
+            tabindex="0"
+            aria-label="Vídeo Montando um PC do zero"
+          >
+            <iframe
+              src="https://www.youtube.com/embed/PlcyMpY0NK0"
+              loading="lazy"
+              allowfullscreen
+              title="Montando um PC do zero"
+            ></iframe>
+            <h3>Montando um PC do zero</h3>
+            <p>Aprenda os passos básicos para montar seu próprio computador.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Seção de notícias e lançamentos recentes -->
+      <section data-aos="fade-up" aria-label="Notícias e Lançamentos">
+        <h2>Notícias e Lançamentos</h2>
+        <div class="videos">
+          <!-- Artigos com imagem, título e descrição, cada um focável e com link para a notícia -->
+          <article
+            class="video"
+            tabindex="0"
+            aria-label="Intel lança 15ª geração de processadores"
+          >
+            <a
+              href="https://www.techtudo.com.br/noticias/2024/10/intel-anuncia-15-geracao-de-processadores-intel-ultra-veja-o-que-mudou-edinfoeletro.ghtml"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="https://s2-techtudo.glbimg.com/PodnR8sVMn9flfIO7O8xTp0elG4=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2024/p/W/m99sBgQUehWSpS3KWibw/imagem-2024-10-09-150753940.png"
+                alt="Intel 15ª geração de processadores"
+                width="100%"
+                height="auto"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/262bc155-d3d5-4406-9af0-a72c8b05b2df.png';"
+              />
+            </a>
+            <h3>Intel lança 15ª geração</h3>
+            <p>
+              Conheça os avanços nos novos chips com foco em IA e desempenho
+              gráfico.
+            </p>
+          </article>
+
+          <article
+            class="video"
+            tabindex="0"
+            aria-label="NVIDIA RTX 5090 placa de vídeo"
+          >
+            <a
+              href="https://www.techtudo.com.br/guia/2025/01/nvidia-rtx-5090-e-boa-mesmo-veja-ficha-tecnica-e-preco-da-placa-de-video-edinfoeletro.ghtml"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="https://www.nvidia.com/content/dam/en-zz/Solutions/geforce/graphic-cards/50-series/rtx-5090/geforce-rtx-5090-learn-more-og-1200x630.jpg"
+                alt="NVIDIA RTX 5090 placa de vídeo (representada pela RTX 4090 imagem oficial)"
+                width="100%"
+                height="auto"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x300?text=Imagem+Indisponível';"
+              />
+            </a>
+            <h3>NVIDIA RTX 5090</h3>
+            <p>
+              Veja o desempenho dessa nova placa topo de linha para gamers e
+              criadores.
+            </p>
+          </article>
+
+          <article
+            class="video"
+            tabindex="0"
+            aria-label="Novidades do Windows 12"
+          >
+            <a
+              href="https://www.techtudo.com.br/noticias/2024/09/windows-12-quais-recursos-serao-lancados-no-novo-sistema-veja-rumores-edsoftwares.ghtml"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="https://canaljms.com/wp-content/uploads/2023/12/w12-1024x576.webp"
+                alt="Logo do Windows 12 (usado logo do Windows 11 por ser oficial e atual)"
+                width="100%"
+                height="auto"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x300?text=Imagem+Indisponível';"
+              />
+            </a>
+            <h3>Novidades do Windows 12</h3>
+            <p>
+              Principais recursos previstos para o Windows 12 e melhorias de
+              performance.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Seção que destaca os benefícios de acompanhar o site -->
+      <section
+        data-aos="fade-up"
+        aria-label="Benefícios de acompanhar o site"
+        class="benefits-section"
+      >
+        <h2>Por que acompanhar o Konsert?</h2>
+        <ul>
+          <li>Conteúdo atualizado sobre tecnologia e manutenção.</li>
+          <li>
+            Dicas práticas para manter seu computador sempre rápido e seguro.
+          </li>
+          <li>
+            Material em vídeo de alta qualidade para facilitar o aprendizado.
+          </li>
+          <li>Comunidade ativa e espaço para tirar dúvidas.</li>
+          <li>Guias aprofundados sobre tendências tecnológicas.</li>
+          <li>Participação em eventos e webinars exclusivos.</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Botão para voltar ao topo da página, com acessibilidade -->
+    <button
+      id="backToTop"
+      title="Voltar ao topo"
+      aria-label="Botão para voltar ao topo da página"
+    >
+      ↑
+    </button>
+
+    <!-- Rodapé simples com informações e links -->
+    <footer class="rodape-simples" role="contentinfo">
+      <div class="container rodape-conteudo">
+        <p>&copy; 2025 - Konsert Community</p>
+        <!-- Navegação secundária no rodapé -->
+        <nav class="rodape-links" aria-label="Links do rodapé">
+          <a href="index.html">Início</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="contato.html">Contato</a>
+          <a href="curiosidades.html">Curiosidades</a>
+          <a href="manutencao.html">Manutenção</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

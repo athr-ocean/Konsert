@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sobre | Curiosidades & Manutenção de PCs</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <script
+      src="https://kit.fontawesome.com/a2d9d5df00.js"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script defer src="js/script.js"></script>
+    <script defer src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        AOS.init({
+          once: true,
+          duration: 700,
+          easing: "ease-in-out",
+        });
+      });
+    </script>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>
+          <a href="index.html" class="logo">
+            <img src="img/LogoK.png" alt="Konsert Logo" />
+          </a>
+        </h1>
+        <nav aria-label="Menu principal">
+          <a href="index.html">Início</a>
+          <a href="curiosidades.html">Curiosidades</a>
+          <a href="manutencao.html">Manutenção</a>
+          <a href="sobre.html" class="ativo" aria-current="page">Sobre</a>
+          <a href="contato.html">Contato</a>
+        </nav>
+        <div class="tools">
+          <input
+            type="search"
+            id="searchInput"
+            class="search-bar"
+            placeholder="Buscar..."
+            aria-label="Buscar conteúdo"
+            autocomplete="off"
+          />
+          <button
+            id="toggleTheme"
+            class="toggle-theme"
+            aria-label="Alternar tema"
+            title="Alternar tema"
+          >
+            ☀️
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section
+        class="bem-vindo"
+        data-aos="fade-up"
+        aria-labelledby="projectTitle"
+      >
+        <h2 id="projectTitle">
+          <i class="fas fa-info-circle" aria-hidden="true"></i> Sobre o Projeto
+        </h2>
+        <div class="video destaque" tabindex="0">
+          <p>
+            Este site foi criado com o objetivo de compartilhar
+            <strong>curiosidades tecnológicas</strong> e
+            <strong>dicas práticas de manutenção de computadores</strong>.
+            Queremos tornar a tecnologia algo fácil, acessível e descomplicado.
+            Nosso compromisso é com a qualidade e clareza do conteúdo.
+          </p>
+        </div>
+      </section>
+
+      <section data-aos="fade-up" aria-labelledby="whoWeAreTitle">
+        <h2 id="whoWeAreTitle">
+          <i class="fas fa-users" aria-hidden="true"></i> Quem Somos
+        </h2>
+        <div class="video destaque" tabindex="0">
+          <p>
+            Somos uma equipe apaixonada por inovação, hardware e conhecimento
+            tecnológico. Nosso propósito é democratizar o acesso à informação de
+            forma leve, direta e gratuita, ajudando usuários a aprenderem e
+            cuidarem melhor dos seus equipamentos.
+          </p>
+          <p>
+            Valorizamos a comunidade, o aprendizado contínuo e o
+            compartilhamento de conhecimento como pilares para um mundo mais
+            conectado e tecnológico.
+          </p>
+        </div>
+      </section>
+
+      <section data-aos="fade-up" aria-labelledby="missionTitle">
+        <h2 id="missionTitle">
+          <i class="fas fa-bullseye" aria-hidden="true"></i> Missão
+        </h2>
+        <div class="video destaque" tabindex="0">
+          <p>
+            Levar conhecimento técnico de forma simples a todos que desejam
+            entender mais sobre computadores e seu funcionamento, para promover
+            autonomia e segurança no uso da tecnologia.
+          </p>
+        </div>
+      </section>
+
+      <section data-aos="fade-up" aria-labelledby="visionValuesTitle">
+        <h2 id="visionValuesTitle">
+          <i class="fas fa-star" aria-hidden="true"></i> Visão e Valores
+        </h2>
+        <div class="video destaque" tabindex="0">
+          <p>
+            <strong>Visão:</strong> Ser referência nacional em conteúdo
+            educacional sobre tecnologia e manutenção.
+          </p>
+          <p>
+            <strong>Valores:</strong> Clareza, inclusão, didática, confiança,
+            inovação e aprendizado contínuo.
+          </p>
+          <p>
+            Buscamos criar um espaço seguro e acessível para todos os públicos,
+            incentivando a curiosidade e o desenvolvimento tecnológico.
+          </p>
+        </div>
+      </section>
+
+      <section data-aos="fade-up" aria-label="Equipe de colaboradores">
+        <h2>Equipe Konsert</h2>
+        <div class="videos" role="list">
+          <article
+            class="video destaque"
+            tabindex="0"
+            role="listitem"
+            aria-label="Descrição da equipe e colaboradores do site"
+          >
+            <img
+              src="img/macaquinho.jpg"
+              alt="Foto da equipe Konsert trabalhando em projetos tecnológicos"
+              width="100%"
+              height="auto"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x300?text=Imagem+Indispon%C3%ADvel';"
+            />
+            <p>
+              Nossa equipe é formada por apaixonados por tecnologia,
+              desenvolvedores, designers e criadores de conteúdo dedicados a
+              oferecer o melhor para você.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <button
+      id="backToTop"
+      title="Voltar ao topo"
+      aria-label="Botão para voltar ao topo da página"
+    >
+      ↑
+    </button>
+    <footer class="rodape-simples" role="contentinfo">
+      <div class="container rodape-conteudo">
+        <p>&copy; 2025 - Konsert Community</p>
+        <nav class="rodape-links" aria-label="Links do rodapé">
+          <a href="index.html">Início</a>
+          <a href="curiosidades.html" aria-current="page">Curiosidades</a>
+          <a href="manutencao.html">Manutenção</a>
+          <a href="sobre.html" aria-current="page">Sobre</a>
+          <a href="contato.html">Contato</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
